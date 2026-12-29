@@ -1,0 +1,6 @@
+{
+  "name": "Gramer Chaka (গ্রামের চাকা)",
+  "description": "A calm, endless open-world 3D free drive where a tiny toy jeep explores a miniature Bangladeshi countryside.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
